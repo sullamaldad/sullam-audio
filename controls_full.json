@@ -1,0 +1,1346 @@
+[
+ {
+  "lesson": "a1-01",
+  "text": "كل كلمة عربية بجانبها نطق لاتيني ومعناها.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": ""
+ },
+ {
+  "lesson": "a1-01",
+  "text": "اضغط ▶ لتسمع الكلمة، واضغط «اسمع» في التمارين لتسمع السؤال.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": ""
+ },
+ {
+  "lesson": "a1-01",
+  "text": "التمارين محسوبة: عشر نقاط، والنتيجة في الشريط.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": ""
+ },
+ {
+  "lesson": "a1-01",
+  "text": "١. لماذا نبدأ بالأذن؟",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "١. لماذا نبدأ بالأذن؟١. Wh"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "قبل أن تقرأ العربية، يجب أن تسمع الفرق بين أصواتها. المتعلم يبدأ بالتمييز السمعي: يسمع الصوتين المتقاربين، ثم يميّز بينهما، ثم ينطقهما. هذا هو ترتيب التدريب الصوتي في تعليم العربية لغير الناطقين بها: استماع، ثم تمييز، ثم نطق.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "١. لماذا نبدأ بالأذن؟١. Wh"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "في هذا الدرس مهارتك الأساسية الاستماع: ثمانية تدريبات سمعية، وكل كلمة يمكنك سماعها بزر ▶.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "١. لماذا نبدأ بالأذن؟١. Wh"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "٢. الحركات الثلاث والسكون",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٢. الحركات الثلاث والسكون٢"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "الحرف وحده ساكن. الحركة فوقه أو تحته هي الصوت الذي يُنطق بعده: الفتحة a، والضمة u، والكسرة i، والسكون لا صوت له.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٢. الحركات الثلاث والسكون٢"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "بَ",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٢. الحركات الثلاث والسكون٢"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "بُ",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٢. الحركات الثلاث والسكون٢"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "بِ",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٢. الحركات الثلاث والسكون٢"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "بْ",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٢. الحركات الثلاث والسكون٢"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "موضع العلامة على الحرف يحدد الصوت",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٢. الحركات الثلاث والسكون٢"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "٣. الشدّة والتنوين",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٣. الشدّة والتنوين٣. Shadd"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "الشدّة تعني أن الحرف يُنطق مرتين، والتنوين نون تُنطق في آخر الكلمة ولا تُكتب. اسمع الفرق:",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٣. الشدّة والتنوين٣. Shadd"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "دَرَسَ",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٣. الشدّة والتنوين٣. Shadd"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "دَرَّسَ",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٣. الشدّة والتنوين٣. Shadd"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "بَابٌ",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٣. الشدّة والتنوين٣. Shadd"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "كِتَابًا",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٣. الشدّة والتنوين٣. Shadd"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "٤. تدريب الأذن ١: اسمع واختر الحركة",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٤. تدريب الأذن ١: اسمع واخ"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "اضغط «اسمع» مرة أو مرتين، ثم اختر الحركة التي سمعتها. الحرف لا يُكتب هنا: أنت تسمع فقط.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٤. تدريب الأذن ١: اسمع واخ"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "أ. الحركة",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٤. تدريب الأذن ١: اسمع واخ"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "بُ",
+  "attr": "hear",
+  "cls": "ls-play",
+  "tag": "BUTTON",
+  "sec": "٤. تدريب الأذن ١: اسمع واخ"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "فَتحة, ضَمَّة, كَسرة, سُكُون",
+  "attr": "say",
+  "cls": "ls-spk ls-say ls-qsay",
+  "tag": "BUTTON",
+  "sec": "٤. تدريب الأذن ١: اسمع واخ"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "تِ",
+  "attr": "hear",
+  "cls": "ls-play",
+  "tag": "BUTTON",
+  "sec": "٤. تدريب الأذن ١: اسمع واخ"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "فَتحة, ضَمَّة, كَسرة, سُكُون",
+  "attr": "say",
+  "cls": "ls-spk ls-say ls-qsay",
+  "tag": "BUTTON",
+  "sec": "٤. تدريب الأذن ١: اسمع واخ"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "مَ",
+  "attr": "hear",
+  "cls": "ls-play",
+  "tag": "BUTTON",
+  "sec": "٤. تدريب الأذن ١: اسمع واخ"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "فَتحة, ضَمَّة, كَسرة, سُكُون",
+  "attr": "say",
+  "cls": "ls-spk ls-say ls-qsay",
+  "tag": "BUTTON",
+  "sec": "٤. تدريب الأذن ١: اسمع واخ"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "نْ",
+  "attr": "hear",
+  "cls": "ls-play",
+  "tag": "BUTTON",
+  "sec": "٤. تدريب الأذن ١: اسمع واخ"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "حركة, سُكُون, شدّة, تنوين",
+  "attr": "say",
+  "cls": "ls-spk ls-say ls-qsay",
+  "tag": "BUTTON",
+  "sec": "٤. تدريب الأذن ١: اسمع واخ"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "٥. تدريب الأذن ٢: أزواج متقاربة",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٥. تدريب الأذن ٢: أزواج مت"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "الكلمتان متشابهتان في كل شيء إلا صوتًا واحدًا. اسمع ثم اختر ما سمعت. هذه أصوات ثقيلة على معظم المتعلمين: س/ص، ت/ط، ك/ق، ه/ح.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٥. تدريب الأذن ٢: أزواج مت"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "ب. الكلمة",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٥. تدريب الأذن ٢: أزواج مت"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "سَارَ",
+  "attr": "hear",
+  "cls": "ls-play",
+  "tag": "BUTTON",
+  "sec": "٥. تدريب الأذن ٢: أزواج مت"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "سَارَ, صَارَ",
+  "attr": "say",
+  "cls": "ls-spk ls-say ls-qsay",
+  "tag": "BUTTON",
+  "sec": "٥. تدريب الأذن ٢: أزواج مت"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "طَالَ",
+  "attr": "hear",
+  "cls": "ls-play",
+  "tag": "BUTTON",
+  "sec": "٥. تدريب الأذن ٢: أزواج مت"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "تَالَ, طَالَ",
+  "attr": "say",
+  "cls": "ls-spk ls-say ls-qsay",
+  "tag": "BUTTON",
+  "sec": "٥. تدريب الأذن ٢: أزواج مت"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "قَلْب",
+  "attr": "hear",
+  "cls": "ls-play",
+  "tag": "BUTTON",
+  "sec": "٥. تدريب الأذن ٢: أزواج مت"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "كَلْب, قَلْب",
+  "attr": "say",
+  "cls": "ls-spk ls-say ls-qsay",
+  "tag": "BUTTON",
+  "sec": "٥. تدريب الأذن ٢: أزواج مت"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "حَال",
+  "attr": "hear",
+  "cls": "ls-play",
+  "tag": "BUTTON",
+  "sec": "٥. تدريب الأذن ٢: أزواج مت"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "حَال, هَال",
+  "attr": "say",
+  "cls": "ls-spk ls-say ls-qsay",
+  "tag": "BUTTON",
+  "sec": "٥. تدريب الأذن ٢: أزواج مت"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "٦. مفردات الدرس: أربع وعشرون كلمة",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٦. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "اسمع كل كلمة، وكرّرها بصوت مسموع مرتين، ثم اقرأها بالحركات.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٦. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "الناس",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٦. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "رَجُل",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٦. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "اِمْرَأَة",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٦. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "وَلَد",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٦. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "بِنْت",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٦. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "طَالِب",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٦. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "مُعَلِّم",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٦. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "صَدِيق",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٦. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "جَار",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٦. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "البيت",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٦. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "بَيْت",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٦. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "بَاب",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٦. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "نَافِذَة",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٦. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "كُرْسِيّ",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٦. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "طَاوِلَة",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٦. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "سَرِير",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٦. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "مِفْتَاح",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٦. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "مَاء",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٦. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "المدينة",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٦. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "مَدْرَسَة",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٦. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "سُوق",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٦. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "شَارِع",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٦. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "سَيَّارَة",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٦. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "مَسْجِد",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٦. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "حَدِيقَة",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٦. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "مَكْتَب",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٦. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "كِتَاب",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٦. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "٧. القاعدة الوحيدة",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٧. القاعدة الوحيدة٧. The o"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "كل حرف عربي له حركة واحدة، والحركة تُنطق بعده لا قبله، وتقرأ من اليمين إلى اليسار.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٧. القاعدة الوحيدة٧. The o"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "Every Arabic letter carries one vowel mark; the vowel is pronounced after the letter, never before it, and you read right to left.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٧. القاعدة الوحيدة٧. The o"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "الحركة تُنطق بعد الحرفكل حرف عربي له حركة واحدة، والحركة تُنطق بعده لا قبله، وتقرأ من اليمين إلى اليسار.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٧. القاعدة الوحيدة٧. The o"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "٨. اكتب ما فهمت",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٨. اكتب ما فهمت٨. Write wh"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "سؤالان كتابيان صغيران، بعد الاستماع.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٨. اكتب ما فهمت٨. Write wh"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "ج. اكتب",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٨. اكتب ما فهمت٨. Write wh"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "9. اكتب نطق مَدْرَسَة بالحروف اللاتينية.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٨. اكتب ما فهمت٨. Write wh"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "10. اكتب الكلمة العربية التي تعني .",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٨. اكتب ما فهمت٨. Write wh"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "٩. الواجب",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٩. الواجب9. Homework▶"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "اسمع كل كلمة من المفردات أربع مرات، وكرّرها بصوت مسموع. سجّل صوتك مرة واحدة، ثم اسمع التسجيل وقارنه بالنموذج.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٩. الواجب9. Homework▶"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "اختر خمسة أزواج متقاربة من الدرس (س/ص، ت/ط) واكتبها بخط يدك مع الحركات.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٩. الواجب9. Homework▶"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "اكتب في دفترك ثلاثة أصوات تجدها صعبة، وارجع إليها في الدرس القادم.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٩. الواجب9. Homework▶"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "اسمع كل كلمة من المفردات أربع مرات، وكرّرها بصوت مسموع. سجّل صوتك مرة واحدة، ثم اسمع التسجيل وقارنه بالنموذج. اختر خمسة أزواج متقاربة من الدرس (س/ص، ت/ط) واكتبها بخط يدك مع الحركات. اكتب في دفترك ثلاثة أصوات تجدها صعبة، وارجع إليها في الدرس القادم.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٩. الواجب9. Homework▶"
+ },
+ {
+  "lesson": "a1-01",
+  "text": "١٠. اختبر نفسك",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "١٠. اختبر نفسك10. Check yo"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "كل جملة لها زر ▶: اسمعها قبل أن تقرأها.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": ""
+ },
+ {
+  "lesson": "a1-02",
+  "text": "اتبع تدريب الظل: اسمع، ثم ردد مع الصوت، ثم قل وحدك.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": ""
+ },
+ {
+  "lesson": "a1-02",
+  "text": "التمارين محسوبة: عشر نقاط.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": ""
+ },
+ {
+  "lesson": "a1-02",
+  "text": "١. ما الجملة الاسمية؟",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "١. ما الجملة الاسمية؟١. Wh"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "الجملة الاسمية تبدأ باسم: مبتدأ، ثم خبر يخبر عنه. لا فعل فيها. «الْبَيْتُ كَبِيرٌ»: البيت مبتدأ، وكبير خبر.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "١. ما الجملة الاسمية؟١. Wh"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "مهارة هذا الدرس الأساسية التحدث: ستسمع النموذج، ثم تردّده، ثم تقول جملك أنت بصوتك. القراءة والكتابة حاضرتان، لكن الإنتاج الشفهي هو الهدف.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "١. ما الجملة الاسمية؟١. Wh"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "٢. النموذج: ست جمل تسمعها",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٢. النموذج: ست جمل تسمعها٢"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "اسمع كل جملة، ثم أعدها بصوت مسموع. لا تقرأ قبل أن تسمع.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٢. النموذج: ست جمل تسمعها٢"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "هَذَا بَيْتٌ",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٢. النموذج: ست جمل تسمعها٢"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "الْبَيْتُ كَبِيرٌ",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٢. النموذج: ست جمل تسمعها٢"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "هَذِهِ مَدْرَسَةٌ",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٢. النموذج: ست جمل تسمعها٢"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "الْمَدْرَسَةُ قَرِيبَةٌ",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٢. النموذج: ست جمل تسمعها٢"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "أَنَا طَالِبٌ",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٢. النموذج: ست جمل تسمعها٢"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "هَذِهِ غُرْفَتِي",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٢. النموذج: ست جمل تسمعها٢"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "٣. تدريب الظل: اسمع ثم قل",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٣. تدريب الظل: اسمع ثم قل٣"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "اسمع الجملة مرة واحدة، دون أن تتكلم.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٣. تدريب الظل: اسمع ثم قل٣"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "أعدها مع الصوت في الوقت نفسه (ظل).",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٣. تدريب الظل: اسمع ثم قل٣"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "أعدها بعد الصوت بثانية، ثم مرة ثالثة وحدك دون سماع.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٣. تدريب الظل: اسمع ثم قل٣"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "القاعدة: ثلاث مرات لكل جملة، والثالثة بلا صوت. إن توقفت، أعد الخطوة الأولى.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٣. تدريب الظل: اسمع ثم قل٣"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "٤. أصوات تحتاج انتباهك",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٤. أصوات تحتاج انتباهك٤. S"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "ثلاثة أخطاء شائعة في النطق عند المبتدئ: التاء المربوطة، وهمزة القطع، والحروف الشمسية.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٤. أصوات تحتاج انتباهك٤. S"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "مَدْرَسَة",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٤. أصوات تحتاج انتباهك٤. S"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "مَاء",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٤. أصوات تحتاج انتباهك٤. S"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "الشَّمْس",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٤. أصوات تحتاج انتباهك٤. S"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "الْقَمَر",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٤. أصوات تحتاج انتباهك٤. S"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "٥. مفردات الدرس: أربع وعشرون كلمة",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٥. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "الصفات",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٥. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "كَبِير",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٥. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "صَغِير",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٥. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "جَدِيد",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٥. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "قَدِيم",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٥. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "جَمِيل",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٥. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "قَرِيب",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٥. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "بَعِيد",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٥. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "سَهْل",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٥. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "البيتُمبتدأ",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٥. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "كبيرٌخبر",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٥. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "البيتُ كبيرٌجملة اسمية",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٥. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "مبتدأ + خبر = جملة تامة",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٥. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "الأماكن",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٥. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "غُرْفَة",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٥. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "مَطْبَخ",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٥. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "حَمَّام",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٥. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "صَالَة",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٥. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "حَدِيقَة",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٥. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "مَدْرَسَة",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٥. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "مَكْتَب",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٥. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "سُوق",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٥. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "العائلة",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٥. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "أَب",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٥. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "أُمّ",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٥. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "أَخ",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٥. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "أُخْت",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٥. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "جَدّ",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٥. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "جَدَّة",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٥. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "صَدِيق",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٥. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "مُعَلِّم",
+  "attr": "say",
+  "cls": "ls-spk",
+  "tag": "BUTTON",
+  "sec": "٥. مفردات الدرس: أربع وعشر"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "٦. القاعدة الوحيدة",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٦. القاعدة الوحيدة٦. The o"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "الْبَيْتُ كَبِيرٌ، وَالْمَدْرَسَةُ قَرِيبَةٌ. الاسم المذكر يأخذ خبرًا مذكرًا، والمؤنث خبرًا مؤنثًا بالتاء.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٦. القاعدة الوحيدة٦. The o"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "al-baytu kabīrun, wa-l-madrasatu qarībatun. A masculine noun takes a masculine predicate; a feminine noun takes one with the feminine -a ending.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٦. القاعدة الوحيدة٦. The o"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "المبتدأ والخبر يتفقان في التذكير والتأنيثالْبَيْتُ كَبِيرٌ، وَالْمَدْرَسَةُ قَرِيبَةٌ. الاسم المذكر يأخذ خبرًا مذكرًا، والمؤنث خبرًا مؤنثًا بالتاء.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٦. القاعدة الوحيدة٦. The o"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "٧. تمارين: قل ثم اختر",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٧. تمارين: قل ثم اختر٧. Pr"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "اقرأ كل جملة بصوت مسموع أولًا، ثم أجب.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٧. تمارين: قل ثم اختر٧. Pr"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "أ. اختر الخبر الصحيح",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٧. تمارين: قل ثم اختر٧. Pr"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "1. الْبَيْتُ _____.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٧. تمارين: قل ثم اختر٧. Pr"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "كَبِيرٌ, كَبِيرَةٌ, كَبِيرُونَ",
+  "attr": "say",
+  "cls": "ls-spk ls-say ls-qsay",
+  "tag": "BUTTON",
+  "sec": "٧. تمارين: قل ثم اختر٧. Pr"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "2. الْمَدْرَسَةُ _____.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٧. تمارين: قل ثم اختر٧. Pr"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "قَرِيبٌ, قَرِيبَةٌ, قَرِيبَاتٌ",
+  "attr": "say",
+  "cls": "ls-spk ls-say ls-qsay",
+  "tag": "BUTTON",
+  "sec": "٧. تمارين: قل ثم اختر٧. Pr"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "3. هَذَا _____.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٧. تمارين: قل ثم اختر٧. Pr"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "غُرْفَةٌ, بَيْتٌ, مَدْرَسَةٌ",
+  "attr": "say",
+  "cls": "ls-spk ls-say ls-qsay",
+  "tag": "BUTTON",
+  "sec": "٧. تمارين: قل ثم اختر٧. Pr"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "4. هَذِهِ _____.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٧. تمارين: قل ثم اختر٧. Pr"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "كِتَابٌ, مَكْتَبٌ, حَدِيقَةٌ",
+  "attr": "say",
+  "cls": "ls-spk ls-say ls-qsay",
+  "tag": "BUTTON",
+  "sec": "٧. تمارين: قل ثم اختر٧. Pr"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "ب. توصيل الصفة بمعناها",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٧. تمارين: قل ثم اختر٧. Pr"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "ج. اكتب",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٧. تمارين: قل ثم اختر٧. Pr"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "9. اكتب نطق جَمِيل بالحروف اللاتينية.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٧. تمارين: قل ثم اختر٧. Pr"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "10. اكتب الكلمة العربية التي تعني .",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٧. تمارين: قل ثم اختر٧. Pr"
+ },
+ {
+  "lesson": "a1-02",
+  "text": "٨. مهمة التحدث",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٨. مهمة التحدث8. Speaking "
+ },
+ {
+  "lesson": "a1-02",
+  "text": "صِف غرفتك في خمس جمل، مستعملًا النموذج: «هَذِهِ غُرْفَتِي. الْغُرْفَةُ صَغِيرَةٌ...». سجّل نفسك مرة واحدة.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٨. مهمة التحدث8. Speaking "
+ },
+ {
+  "lesson": "a1-02",
+  "text": "قل الجمل الخمس ثلاث مرات، المرة الثالثة بلا ورقة.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٨. مهمة التحدث8. Speaking "
+ },
+ {
+  "lesson": "a1-02",
+  "text": "سجّل الصوت، ثم اسمعه وحدك.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٨. مهمة التحدث8. Speaking "
+ },
+ {
+  "lesson": "a1-02",
+  "text": "أعد التسجيل مرة أخيرة بعد التصحيح.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٨. مهمة التحدث8. Speaking "
+ },
+ {
+  "lesson": "a1-02",
+  "text": "صِف غرفتك في خمس جمل، مستعملًا النموذج: «هَذِهِ غُرْفَتِي. الْغُرْفَةُ صَغِيرَةٌ...». سجّل نفسك مرة واحدة.قل الجمل الخمس ثلاث مرات، المرة الثالثة بلا ورقة. سجّل الصوت، ثم اسمعه وحدك. أعد التسجيل مرة أخيرة بعد التصحيح.",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٨. مهمة التحدث8. Speaking "
+ },
+ {
+  "lesson": "a1-02",
+  "text": "٩. اختبر نفسك",
+  "attr": "say",
+  "cls": "ls-spk ls-say",
+  "tag": "BUTTON",
+  "sec": "٩. اختبر نفسك9. Check your"
+ }
+]

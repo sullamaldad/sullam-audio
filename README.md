@@ -10,3 +10,14 @@ Audio clips for the A1 lessons of the blog سُلّم الضاد (https://sullam
 
 Clip ids are the first 10 hex characters of the SHA-1 of the exact Arabic string, so the same text always
 maps to the same file name.
+
+## Regenerating clips
+
+`build.py` takes a controls JSON (`controls_full.json` is the current list, harvested from the live lesson
+DOM: lesson, exact Arabic text) and regenerates every clip plus `manifest.json`:
+
+    pip install edge-tts
+    python3 build.py controls_full.json
+
+Clip ids are the first 10 hex characters of the SHA-1 of the exact Arabic string, so unchanged strings keep
+their file names. Reworded or new blocks need a new harvest of the live page before running it.
