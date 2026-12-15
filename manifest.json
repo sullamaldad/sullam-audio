@@ -1,0 +1,722 @@
+[
+ {
+  "lesson": "a1-01",
+  "id": "d431deab71",
+  "text": "بَ",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-01/d431deab71.mp3",
+  "bytes": 3405,
+  "seconds": 0.46
+ },
+ {
+  "lesson": "a1-01",
+  "id": "db369760ad",
+  "text": "بُ",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-01/db369760ad.mp3",
+  "bytes": 4269,
+  "seconds": 0.62
+ },
+ {
+  "lesson": "a1-01",
+  "id": "3d7326a9ba",
+  "text": "بِ",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-01/3d7326a9ba.mp3",
+  "bytes": 3981,
+  "seconds": 0.57
+ },
+ {
+  "lesson": "a1-01",
+  "id": "3099363eed",
+  "text": "بْ",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-01/3099363eed.mp3",
+  "bytes": 4125,
+  "seconds": 0.59
+ },
+ {
+  "lesson": "a1-01",
+  "id": "a534bf110d",
+  "text": "دَرَسَ",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-01/a534bf110d.mp3",
+  "bytes": 5565,
+  "seconds": 0.82
+ },
+ {
+  "lesson": "a1-01",
+  "id": "b99a4e41f8",
+  "text": "دَرَّسَ",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-01/b99a4e41f8.mp3",
+  "bytes": 5997,
+  "seconds": 0.9
+ },
+ {
+  "lesson": "a1-01",
+  "id": "b7831c1d13",
+  "text": "بَابٌ",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-01/b7831c1d13.mp3",
+  "bytes": 5421,
+  "seconds": 0.8
+ },
+ {
+  "lesson": "a1-01",
+  "id": "9e10f0206c",
+  "text": "كِتَابًا",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-01/9e10f0206c.mp3",
+  "bytes": 6717,
+  "seconds": 1.01
+ },
+ {
+  "lesson": "a1-01",
+  "id": "ecbc66cf6b",
+  "text": "تِ",
+  "attr": "data-hear",
+  "cls": "ls-play",
+  "file": "a1-01/ecbc66cf6b.mp3",
+  "bytes": 3405,
+  "seconds": 0.46
+ },
+ {
+  "lesson": "a1-01",
+  "id": "377f54ce9e",
+  "text": "مَ",
+  "attr": "data-hear",
+  "cls": "ls-play",
+  "file": "a1-01/377f54ce9e.mp3",
+  "bytes": 3981,
+  "seconds": 0.56
+ },
+ {
+  "lesson": "a1-01",
+  "id": "6f7fcb542c",
+  "text": "نْ",
+  "attr": "data-hear",
+  "cls": "ls-play",
+  "file": "a1-01/6f7fcb542c.mp3",
+  "bytes": 3693,
+  "seconds": 0.52
+ },
+ {
+  "lesson": "a1-01",
+  "id": "7b8c7a223e",
+  "text": "سَارَ",
+  "attr": "data-hear",
+  "cls": "ls-play",
+  "file": "a1-01/7b8c7a223e.mp3",
+  "bytes": 5421,
+  "seconds": 0.8
+ },
+ {
+  "lesson": "a1-01",
+  "id": "fb2ae4bb75",
+  "text": "طَالَ",
+  "attr": "data-hear",
+  "cls": "ls-play",
+  "file": "a1-01/fb2ae4bb75.mp3",
+  "bytes": 4989,
+  "seconds": 0.73
+ },
+ {
+  "lesson": "a1-01",
+  "id": "ab0f753b77",
+  "text": "قَلْب",
+  "attr": "data-hear",
+  "cls": "ls-play",
+  "file": "a1-01/ab0f753b77.mp3",
+  "bytes": 5565,
+  "seconds": 0.82
+ },
+ {
+  "lesson": "a1-01",
+  "id": "f03fc5ee3b",
+  "text": "حَال",
+  "attr": "data-hear",
+  "cls": "ls-play",
+  "file": "a1-01/f03fc5ee3b.mp3",
+  "bytes": 5997,
+  "seconds": 0.89
+ },
+ {
+  "lesson": "a1-01",
+  "id": "860711ae10",
+  "text": "رَجُل",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-01/860711ae10.mp3",
+  "bytes": 5709,
+  "seconds": 0.85
+ },
+ {
+  "lesson": "a1-01",
+  "id": "f024a2b846",
+  "text": "اِمْرَأَة",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-01/f024a2b846.mp3",
+  "bytes": 5565,
+  "seconds": 0.84
+ },
+ {
+  "lesson": "a1-01",
+  "id": "52e03dce73",
+  "text": "وَلَد",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-01/52e03dce73.mp3",
+  "bytes": 5997,
+  "seconds": 0.91
+ },
+ {
+  "lesson": "a1-01",
+  "id": "8c9051214c",
+  "text": "بِنْت",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-01/8c9051214c.mp3",
+  "bytes": 5709,
+  "seconds": 0.84
+ },
+ {
+  "lesson": "a1-01",
+  "id": "86a43d617f",
+  "text": "طَالِب",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-01/86a43d617f.mp3",
+  "bytes": 5565,
+  "seconds": 0.83
+ },
+ {
+  "lesson": "a1-01",
+  "id": "b5bf746ced",
+  "text": "مُعَلِّم",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-01/b5bf746ced.mp3",
+  "bytes": 7149,
+  "seconds": 1.1
+ },
+ {
+  "lesson": "a1-01",
+  "id": "0776eee9ac",
+  "text": "صَدِيق",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-01/0776eee9ac.mp3",
+  "bytes": 6717,
+  "seconds": 1.01
+ },
+ {
+  "lesson": "a1-01",
+  "id": "84abe496c4",
+  "text": "جَار",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-01/84abe496c4.mp3",
+  "bytes": 5997,
+  "seconds": 0.9
+ },
+ {
+  "lesson": "a1-01",
+  "id": "b4766f858f",
+  "text": "بَيْت",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-01/b4766f858f.mp3",
+  "bytes": 5997,
+  "seconds": 0.91
+ },
+ {
+  "lesson": "a1-01",
+  "id": "6233226749",
+  "text": "بَاب",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-01/6233226749.mp3",
+  "bytes": 5421,
+  "seconds": 0.8
+ },
+ {
+  "lesson": "a1-01",
+  "id": "3e41d82f33",
+  "text": "نَافِذَة",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-01/3e41d82f33.mp3",
+  "bytes": 6141,
+  "seconds": 0.93
+ },
+ {
+  "lesson": "a1-01",
+  "id": "cc3d7f4f2a",
+  "text": "كُرْسِيّ",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-01/cc3d7f4f2a.mp3",
+  "bytes": 5709,
+  "seconds": 0.86
+ },
+ {
+  "lesson": "a1-01",
+  "id": "63524c2339",
+  "text": "طَاوِلَة",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-01/63524c2339.mp3",
+  "bytes": 5421,
+  "seconds": 0.82
+ },
+ {
+  "lesson": "a1-01",
+  "id": "9db67ec5c3",
+  "text": "سَرِير",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-01/9db67ec5c3.mp3",
+  "bytes": 6285,
+  "seconds": 0.94
+ },
+ {
+  "lesson": "a1-01",
+  "id": "5f42ab1c87",
+  "text": "مِفْتَاح",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-01/5f42ab1c87.mp3",
+  "bytes": 6573,
+  "seconds": 0.99
+ },
+ {
+  "lesson": "a1-01",
+  "id": "a9381776c5",
+  "text": "مَاء",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-01/a9381776c5.mp3",
+  "bytes": 5277,
+  "seconds": 0.78
+ },
+ {
+  "lesson": "a1-01",
+  "id": "3ad9a6ac42",
+  "text": "مَدْرَسَة",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-01/3ad9a6ac42.mp3",
+  "bytes": 5853,
+  "seconds": 0.88
+ },
+ {
+  "lesson": "a1-01",
+  "id": "fc82450835",
+  "text": "سُوق",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-01/fc82450835.mp3",
+  "bytes": 5853,
+  "seconds": 0.87
+ },
+ {
+  "lesson": "a1-01",
+  "id": "8b6139113f",
+  "text": "شَارِع",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-01/8b6139113f.mp3",
+  "bytes": 5997,
+  "seconds": 0.89
+ },
+ {
+  "lesson": "a1-01",
+  "id": "e1ef97e115",
+  "text": "سَيَّارَة",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-01/e1ef97e115.mp3",
+  "bytes": 6285,
+  "seconds": 0.94
+ },
+ {
+  "lesson": "a1-01",
+  "id": "965320020e",
+  "text": "مَسْجِد",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-01/965320020e.mp3",
+  "bytes": 6285,
+  "seconds": 0.95
+ },
+ {
+  "lesson": "a1-01",
+  "id": "24be516503",
+  "text": "حَدِيقَة",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-01/24be516503.mp3",
+  "bytes": 5997,
+  "seconds": 0.89
+ },
+ {
+  "lesson": "a1-01",
+  "id": "2b634eedec",
+  "text": "مَكْتَب",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-01/2b634eedec.mp3",
+  "bytes": 5997,
+  "seconds": 0.89
+ },
+ {
+  "lesson": "a1-01",
+  "id": "110b12ce5d",
+  "text": "كِتَاب",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-01/110b12ce5d.mp3",
+  "bytes": 5853,
+  "seconds": 0.88
+ },
+ {
+  "lesson": "a1-02",
+  "id": "066c9e2c99",
+  "text": "هَذَا بَيْتٌ",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-02/066c9e2c99.mp3",
+  "bytes": 7581,
+  "seconds": 1.18
+ },
+ {
+  "lesson": "a1-02",
+  "id": "79ff3928a8",
+  "text": "الْبَيْتُ كَبِيرٌ",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-02/79ff3928a8.mp3",
+  "bytes": 8877,
+  "seconds": 1.37
+ },
+ {
+  "lesson": "a1-02",
+  "id": "7dfd4403d8",
+  "text": "هَذِهِ مَدْرَسَةٌ",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-02/7dfd4403d8.mp3",
+  "bytes": 8733,
+  "seconds": 1.35
+ },
+ {
+  "lesson": "a1-02",
+  "id": "e779f9f366",
+  "text": "الْمَدْرَسَةُ قَرِيبَةٌ",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-02/e779f9f366.mp3",
+  "bytes": 10893,
+  "seconds": 1.71
+ },
+ {
+  "lesson": "a1-02",
+  "id": "4c79f33bbe",
+  "text": "أَنَا طَالِبٌ",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-02/4c79f33bbe.mp3",
+  "bytes": 8013,
+  "seconds": 1.23
+ },
+ {
+  "lesson": "a1-02",
+  "id": "f8593a3ce1",
+  "text": "هَذِهِ غُرْفَتِي",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-02/f8593a3ce1.mp3",
+  "bytes": 8877,
+  "seconds": 1.38
+ },
+ {
+  "lesson": "a1-02",
+  "id": "3ad9a6ac42",
+  "text": "مَدْرَسَة",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-02/3ad9a6ac42.mp3",
+  "bytes": 5853,
+  "seconds": 0.88
+ },
+ {
+  "lesson": "a1-02",
+  "id": "a9381776c5",
+  "text": "مَاء",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-02/a9381776c5.mp3",
+  "bytes": 5277,
+  "seconds": 0.78
+ },
+ {
+  "lesson": "a1-02",
+  "id": "c38099cc04",
+  "text": "الشَّمْس",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-02/c38099cc04.mp3",
+  "bytes": 6285,
+  "seconds": 0.94
+ },
+ {
+  "lesson": "a1-02",
+  "id": "03b9e7a092",
+  "text": "الْقَمَر",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-02/03b9e7a092.mp3",
+  "bytes": 6717,
+  "seconds": 1.02
+ },
+ {
+  "lesson": "a1-02",
+  "id": "c9833fd47e",
+  "text": "كَبِير",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-02/c9833fd47e.mp3",
+  "bytes": 5565,
+  "seconds": 0.82
+ },
+ {
+  "lesson": "a1-02",
+  "id": "023e66c26f",
+  "text": "صَغِير",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-02/023e66c26f.mp3",
+  "bytes": 6141,
+  "seconds": 0.92
+ },
+ {
+  "lesson": "a1-02",
+  "id": "43b3f06d05",
+  "text": "جَدِيد",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-02/43b3f06d05.mp3",
+  "bytes": 6429,
+  "seconds": 0.98
+ },
+ {
+  "lesson": "a1-02",
+  "id": "7600e3c3c9",
+  "text": "قَدِيم",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-02/7600e3c3c9.mp3",
+  "bytes": 6285,
+  "seconds": 0.95
+ },
+ {
+  "lesson": "a1-02",
+  "id": "6e34cf851e",
+  "text": "جَمِيل",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-02/6e34cf851e.mp3",
+  "bytes": 6141,
+  "seconds": 0.94
+ },
+ {
+  "lesson": "a1-02",
+  "id": "ef5124a073",
+  "text": "قَرِيب",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-02/ef5124a073.mp3",
+  "bytes": 5853,
+  "seconds": 0.88
+ },
+ {
+  "lesson": "a1-02",
+  "id": "a944cf94a3",
+  "text": "بَعِيد",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-02/a944cf94a3.mp3",
+  "bytes": 6429,
+  "seconds": 0.96
+ },
+ {
+  "lesson": "a1-02",
+  "id": "ed448ad12a",
+  "text": "سَهْل",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-02/ed448ad12a.mp3",
+  "bytes": 6141,
+  "seconds": 0.92
+ },
+ {
+  "lesson": "a1-02",
+  "id": "9e95378eae",
+  "text": "غُرْفَة",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-02/9e95378eae.mp3",
+  "bytes": 6141,
+  "seconds": 0.93
+ },
+ {
+  "lesson": "a1-02",
+  "id": "b8d29bfb86",
+  "text": "مَطْبَخ",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-02/b8d29bfb86.mp3",
+  "bytes": 6285,
+  "seconds": 0.94
+ },
+ {
+  "lesson": "a1-02",
+  "id": "74adcc6df5",
+  "text": "حَمَّام",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-02/74adcc6df5.mp3",
+  "bytes": 6717,
+  "seconds": 1.02
+ },
+ {
+  "lesson": "a1-02",
+  "id": "00940be159",
+  "text": "صَالَة",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-02/00940be159.mp3",
+  "bytes": 5565,
+  "seconds": 0.82
+ },
+ {
+  "lesson": "a1-02",
+  "id": "24be516503",
+  "text": "حَدِيقَة",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-02/24be516503.mp3",
+  "bytes": 5997,
+  "seconds": 0.89
+ },
+ {
+  "lesson": "a1-02",
+  "id": "2b634eedec",
+  "text": "مَكْتَب",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-02/2b634eedec.mp3",
+  "bytes": 5997,
+  "seconds": 0.89
+ },
+ {
+  "lesson": "a1-02",
+  "id": "fc82450835",
+  "text": "سُوق",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-02/fc82450835.mp3",
+  "bytes": 5853,
+  "seconds": 0.87
+ },
+ {
+  "lesson": "a1-02",
+  "id": "b3ec1ffe3b",
+  "text": "أَب",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-02/b3ec1ffe3b.mp3",
+  "bytes": 3693,
+  "seconds": 0.53
+ },
+ {
+  "lesson": "a1-02",
+  "id": "d81f386701",
+  "text": "أُمّ",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-02/d81f386701.mp3",
+  "bytes": 4125,
+  "seconds": 0.59
+ },
+ {
+  "lesson": "a1-02",
+  "id": "aec89660c9",
+  "text": "أَخ",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-02/aec89660c9.mp3",
+  "bytes": 5709,
+  "seconds": 0.84
+ },
+ {
+  "lesson": "a1-02",
+  "id": "61616be0d3",
+  "text": "أُخْت",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-02/61616be0d3.mp3",
+  "bytes": 5997,
+  "seconds": 0.91
+ },
+ {
+  "lesson": "a1-02",
+  "id": "0d5333617d",
+  "text": "جَدّ",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-02/0d5333617d.mp3",
+  "bytes": 5277,
+  "seconds": 0.79
+ },
+ {
+  "lesson": "a1-02",
+  "id": "27d3b483c6",
+  "text": "جَدَّة",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-02/27d3b483c6.mp3",
+  "bytes": 5277,
+  "seconds": 0.78
+ },
+ {
+  "lesson": "a1-02",
+  "id": "0776eee9ac",
+  "text": "صَدِيق",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-02/0776eee9ac.mp3",
+  "bytes": 6717,
+  "seconds": 1.01
+ },
+ {
+  "lesson": "a1-02",
+  "id": "b5bf746ced",
+  "text": "مُعَلِّم",
+  "attr": "data-say",
+  "cls": "ls-spk",
+  "file": "a1-02/b5bf746ced.mp3",
+  "bytes": 7149,
+  "seconds": 1.1
+ }
+]
