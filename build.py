@@ -46,7 +46,10 @@ def main(controls_path,workers=5):
         raw=f"raw/{it['lesson']}_{it['id']}.mp3"; out=f"site/{it['lesson']}/{it['id']}.mp3"
         os.makedirs(f"site/{it['lesson']}",exist_ok=True)
         if not os.path.exists(raw): continue
-        if not norm(raw,out): print('NORMFAIL',raw); continue
+        if os.path.exists(out) and os.path.getmtime(out)>=os.path.getmtime(raw):
+            pass
+        elif not norm(raw,out):
+            print('NORMFAIL',raw); continue
         dur=float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',out],capture_output=True,text=True).stdout.strip())
         man.append({'lesson':it['lesson'],'id':it['id'],'text':it['text'],'attr':it['attr'],'cls':it['cls'],
                     'section':it['sec'],'file':f"{it['lesson']}/{it['id']}.mp3",
